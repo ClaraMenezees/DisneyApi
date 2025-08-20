@@ -21,7 +21,4 @@ A proposta é oferecer uma **enciclopédia digital encantada**, conectada a uma 
 - **Autenticação:** JWT (para favoritos/coleções)  
 - **Hospedagem:** Vercel (frontend), Render/Heroku (API)  
 
----
 
-git clone https://github.com/seu-usuario/dizapi.git
-cd dizapi
